@@ -1,7 +1,7 @@
 # Introducción
 
-## # ¿Qué es y para qué sirve?
+## ¿Qué es y para qué sirve?
 
-## # Público objetivo
+## Público objetivo
 
-## # Motivación para elegir el proyecto
+## Motivación para elegir el proyecto
