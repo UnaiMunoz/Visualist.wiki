@@ -1,0 +1,1 @@
+# Problemas encontrados y soluciones aplicadas
