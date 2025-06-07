@@ -4,9 +4,9 @@
 
 frontend/
 ├── public/                     # Recursos estáticos
-│   └── _redirects             # Reglas de redirección de Netlify para SPA
+│   └── _redirects              # Reglas de redirección de Netlify para SPA
 ├── src/
-│   ├── components/            # Componentes reutilizables de React
+│   ├── components/             # Componentes reutilizables de React
 │   │   ├── Carousel.jsx
 │   │   ├── CarouselItem.jsx
 │   │   ├── Footer.jsx
@@ -14,17 +14,17 @@ frontend/
 │   │   ├── Layout.jsx
 │   │   ├── Navbar.jsx
 │   │   └── ...
-│   ├── config/                # Archivos de configuración
+│   ├── config/                 # Archivos de configuración
 │   │   └── env.js
-│   ├── context/               # Gestión del estado de autenticación
+│   ├── context/                # Gestión del estado de autenticación
 │   │   └── AuthContext.jsx
-│   ├── css/                   # Hojas de estilo CSS
+│   ├── css/                    # Hojas de estilo CSS
 │   │   ├── index2.css
 │   │   ├── auth.css
 │   │   ├── media-detail.css
 │   │   ├── profile.css
 │   │   └── ...
-│   ├── pages/                 # Páginas principales
+│   ├── pages/                  # Páginas principales
 │   │   ├── Home.jsx
 │   │   ├── Movies.jsx
 │   │   ├── MovieDetail.jsx
@@ -33,7 +33,7 @@ frontend/
 │   │   ├── Login.jsx
 │   │   ├── Register.jsx
 │   │   └── Profile.jsx
-│   ├── services/              # Servicio de API
+│   ├── services/               # Servicios API
 │   │   ├── authServices.js
 │   │   ├── listServices.js
 │   │   ├── moviesServices.js
@@ -42,7 +42,8 @@ frontend/
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── index.css
-└── package.json              # Dependencias y scripts de construcción
+└── package.json                # Dependencias y scripts de construcción
+
 
 
 
