@@ -44,7 +44,7 @@ frontend/
 │   ├── main.jsx
 │   └── index.css
 └── package.json                # Dependencias y scripts de construcción
-'''
+´´´
 
 ## Back-end
 
@@ -86,5 +86,5 @@ backend/
     ├── ListManager.php
     ├── TMDBService.php
     └── User.php
-'''
+´´´
    
