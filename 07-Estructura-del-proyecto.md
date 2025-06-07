@@ -2,7 +2,7 @@
 
 ## Front-end
 
-"""
+```
 frontend/
 ├── public/                     # Recursos estáticos
 │   └── _redirects              # Reglas de redirección de Netlify para SPA
@@ -44,7 +44,7 @@ frontend/
 │   ├── main.jsx
 │   └── index.css
 └── package.json                # Dependencias y scripts de construcción
-"""
+'''
 
 ## Back-end
 
