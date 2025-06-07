@@ -2,6 +2,7 @@
 
 ## Front-end
 
+"""
 frontend/
 ├── public/                     # Recursos estáticos
 │   └── _redirects              # Reglas de redirección de Netlify para SPA
@@ -43,12 +44,11 @@ frontend/
 │   ├── main.jsx
 │   └── index.css
 └── package.json                # Dependencias y scripts de construcción
-
-
-
+"""
 
 ## Back-end
 
+"""
 backend/
 ├── .env.example              # Variables de entorno de ejemplo
 ├── .htaccess                 # Configuración para Apache
@@ -86,5 +86,5 @@ backend/
     ├── ListManager.php
     ├── TMDBService.php
     └── User.php
-
+"""
    
