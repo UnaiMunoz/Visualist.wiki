@@ -48,7 +48,7 @@ frontend/
 
 ## Back-end
 
-"""
+'''
 backend/
 ├── .env.example              # Variables de entorno de ejemplo
 ├── .htaccess                 # Configuración para Apache
@@ -86,5 +86,5 @@ backend/
     ├── ListManager.php
     ├── TMDBService.php
     └── User.php
-"""
+'''
    
