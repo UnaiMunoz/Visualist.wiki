@@ -15,8 +15,6 @@ frontend/
 │   │   ├── Layout.jsx
 │   │   ├── Navbar.jsx
 │   │   └── ...
-│   ├── config/                 # Archivos de configuración
-│   │   └── env.js
 │   ├── context/                # Gestión del estado de autenticación
 │   │   └── AuthContext.jsx
 │   ├── css/                    # Hojas de estilo CSS
