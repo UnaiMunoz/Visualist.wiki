@@ -10,14 +10,14 @@
 - **JavaScript ES6+**
 
 ### ⚙️ Backend
-- **[[PHP](https://www.php.net/)](https://www.php.net/) 7.4+** 
+- **[[PHP](https://www.php.net/)] 7.4+** 
 
 ### 🗄️ Base de Datos
-- **[[MySQL](https://www.mysql.com/)](https://www.mysql.com/)** - Sistema de gestión de bases de datos relacionales
+- **[[MySQL](https://www.mysql.com/)]** - Sistema de gestión de bases de datos relacionales
 
 ### 🌐 APIs Externas
-- **[[TMDb API](https://www.themoviedb.org/documentation/api)](https://www.themoviedb.org/documentation/api)** - The Movie Database para información de películas y series
+- **[[TMDb API](https://www.themoviedb.org/documentation/api)** - The Movie Database para información de películas y series
 
 ### 🚀 Hosting y Despliegue
-- **[[Netlify](https://www.netlify.com/)](https://www.netlify.com/)**
-- **[[Railway](https://railway.app/)](https://railway.app/)**
+- **[[Netlify](https://www.netlify.com/)]**
+- **[[Railway](https://railway.app/)]**
