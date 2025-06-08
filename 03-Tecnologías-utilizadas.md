@@ -3,8 +3,8 @@
 ## 🚀 Tecnologías Utilizadas
 
 ### 🎨 Frontend
-- **[[React](https://reactjs.org/)](https://reactjs.org/) 19.0.0** - Biblioteca de JavaScript para construir interfaces de usuario
-- **[[React Router DOM](https://reactrouter.com/)](https://reactrouter.com/) 7.3.0** - Enrutamiento declarativo para React
+- **[[React](https://reactjs.org/)] 19.0.0** - Biblioteca de JavaScript para construir interfaces de usuario
+- **[[React Router DOM](https://reactrouter.com/)] 7.3.0** - Enrutamiento declarativo para React
 - **HTML5**
 - **CSS3**
 - **JavaScript ES6+**
