@@ -81,7 +81,6 @@ backend/
 ├── config/                   # Configuración
 │   └── config.php
 └── includes/                 # Clases compartidas y utilidades
-    ├── ApiHelper.php
     ├── Database.php
     ├── ListManager.php
     ├── TMDBService.php
