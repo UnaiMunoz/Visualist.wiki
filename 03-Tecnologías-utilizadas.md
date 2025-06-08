@@ -1,14 +1,22 @@
-# Tecnologías utilizadas
+# Tecnologías Utilizadas
 
-## Front-end
+## Frontend
 
-* React
-* HTML, CSS y JavaScript
+- **React**  
+- **HTML5, CSS3 y JavaScript**  
 
-## Back-end
 
-* PHP
+## Backend
 
-## Base de datos
+- **PHP**  
 
-* MySQL
+
+## Base de Datos
+
+- **MySQL**  
+
+
+## Hosting y Despliegue
+
+- **Netlify**  
+- **Railway**  
