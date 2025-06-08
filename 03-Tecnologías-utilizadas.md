@@ -3,8 +3,8 @@
 ## 🚀 Tecnologías Utilizadas
 
 ### 🎨 Frontend
-- **[[React](https://reactjs.org/)] 19.0.0** - Biblioteca de JavaScript para construir interfaces de usuario
-- **[[React Router DOM](https://reactrouter.com/)] 7.3.0** - Enrutamiento declarativo para React
+- **[[React](https://reactjs.org/)] 19.0.0**
+- **[[React Router DOM](https://reactrouter.com/)] 7.3.0**
 - **HTML5**
 - **CSS3**
 - **JavaScript ES6+**
@@ -13,10 +13,10 @@
 - **[[PHP](https://www.php.net/)] 7.4+** 
 
 ### 🗄️ Base de Datos
-- **[[MySQL](https://www.mysql.com/)]** - Sistema de gestión de bases de datos relacionales
+- **[[MySQL](https://www.mysql.com/)]**
 
 ### 🌐 APIs Externas
-- **[[TMDb API](https://www.themoviedb.org/documentation/api)** - The Movie Database para información de películas y series
+- **[[TMDb API](https://www.themoviedb.org/documentation/api)**
 
 ### 🚀 Hosting y Despliegue
 - **[[Netlify](https://www.netlify.com/)]**
