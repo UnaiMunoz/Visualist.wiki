@@ -33,14 +33,3 @@ La paleta sigue una lógica funcional clara: colores fríos para interacción, c
 
 El espaciado se basa en una cuadrícula modular para garantizar consistencia visual en todos los elementos. La jerarquía tipográfica permite escaneo rápido y mejora la legibilidad en contextos de alta densidad informativa.
 
----
-
-## 💡 Consideraciones Adicionales
-
-- Se recomienda mantener **contrastes altos** para accesibilidad.
-- Todos los botones y elementos interactivos deben tener **estados visuales** claros: `hover`, `active`, `focus`.
-- Las transiciones deben ser **suaves (150–250ms)** para no romper la experiencia del usuario.
-
----
-
-> Este sistema de diseño está pensado para ser **escalable**, **moderno** y **accesible**, ideal para dashboards, apps web o sitios con enfoque visual nocturno.
